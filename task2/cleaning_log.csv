@@ -1,0 +1,13 @@
+addım,əvvəl_sətir,sonra_sətir,təsir_edən_sətir,səbəb
+customers: duplicate IDs,2264,2235,29,duplicate customer_id
+customers: missing email,2235,2235,94,empty email
+customers: city spellings,2235,2235,1390,11 spellings for 4 cities
+customers: phone formats,2235,2235,2235,3 phone formats
+orders: duplicate IDs,61629,61235,394,duplicate order_id
+orders: missing amount,61235,61044,191,N/A amount
+orders: negative amount,61044,60708,336,amount below zero
+orders: amount outliers,60708,60586,122,amount above 3000
+orders: future dates,60586,60464,122,date in 2027
+orders: status case,60464,60464,15056,completed and Completed
+merge: missing customer,60464,59639,825,customer_id not found
+orders: precision check,59639,59639,0,2 decimals checked

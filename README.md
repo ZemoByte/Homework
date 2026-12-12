@@ -1,13 +1,16 @@
 # Homework
 
-Week 1 assignment for Python for Data Engineering at AzTU, master's program,
-group M656a.
+Python for Data Engineering at AzTU, master's program, group M656a.
 
 Student: Rahim
 Student ID: 2026201235
 
-All work for this assignment is inside `task1/`. Later tasks will go into
-`task2/`, `task3/`, and so on.
+This repository contains the individual assignments. Each task has its own
+folder with code, cleaning log or benchmark results, report, decisions, and
+screenshots.
+
+- `task1/`: Week 1, environment, large CSV processing, formats, pandas and DuckDB
+- `task2/`: Week 2, dirty data cleaning, merge validation, pandas and Polars
 
 ## Setup
 
@@ -17,10 +20,10 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## Run task 1
+## Task 1
 
-The dataset is generated with the instructor's `gen_w1.py` and my ID. Data
-files are not committed. From the repository root:
+The data was generated with the instructor's `gen_w1.py`. Data files are not
+committed.
 
 ```bash
 .venv/bin/python task1/agg_pure.py 2026201235
@@ -31,9 +34,26 @@ files are not committed. From the repository root:
 .venv/bin/python task1/compare.py
 ```
 
+## Task 2
+
+The data was generated with the instructor's `gen_w2.py`. Raw data is not
+committed.
+
+```bash
+.venv/bin/python task2/inspect_data.py 2026201235 orders
+.venv/bin/python task2/inspect_data.py 2026201235 customers
+.venv/bin/python task2/clean_analyze.py 2026201235 log
+.venv/bin/python task2/clean_analyze.py 2026201235 analysis
+.venv/bin/python task2/polars_pipeline.py 2026201235
+```
+
 ## Links
 
 - [Task 1 overview](task1/README.md)
-- [One-page report](task1/REPORT.md)
-- [Decision journal](task1/DECISIONS.md)
-- [Screenshots](task1/screenshots/)
+- [Task 1 report](task1/REPORT.md)
+- [Task 1 decisions](task1/DECISIONS.md)
+- [Task 2 overview](task2/README.md)
+- [Task 2 report](task2/REPORT.md)
+- [Task 2 decisions](task2/DECISIONS.md)
+- [Task 2 cleaning log](task2/cleaning_log.csv)
+- [Screenshots](task2/screenshots/)
