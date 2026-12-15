@@ -16,3 +16,6 @@ results/
 *_changes_*.csv
 *.duckdb
 *.duckdb.wal
+task4/bronze/
+task4/silver/
+task4/gold/

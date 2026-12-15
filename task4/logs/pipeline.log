@@ -1,0 +1,98 @@
+2026-12-15 15:25:03,065 INFO extract extract_start date=2026-11-01
+2026-12-15 15:25:03,069 INFO extract extract_request date=2026-11-01 page=1 attempt=1 status=200
+2026-12-15 15:25:03,071 INFO extract extract_start date=2026-11-04
+2026-12-15 15:25:03,071 INFO extract extract_request date=2026-11-01 page=2 attempt=1 status=200
+2026-12-15 15:25:03,074 INFO extract extract_request date=2026-11-01 page=3 attempt=1 status=200
+2026-12-15 15:25:03,074 INFO extract extract_request date=2026-11-04 page=1 attempt=1 status=200
+2026-12-15 15:25:03,077 INFO extract extract_request date=2026-11-01 page=4 attempt=1 status=200
+2026-12-15 15:25:03,077 INFO extract extract_request date=2026-11-04 page=2 attempt=1 status=200
+2026-12-15 15:25:03,080 INFO extract extract_request date=2026-11-01 page=5 attempt=1 status=200
+2026-12-15 15:25:03,080 INFO extract extract_request date=2026-11-04 page=3 attempt=1 status=200
+2026-12-15 15:25:03,083 INFO extract extract_request date=2026-11-04 page=4 attempt=1 status=200
+2026-12-15 15:25:03,084 INFO extract extract_request date=2026-11-01 page=6 attempt=1 status=200
+2026-12-15 15:25:03,086 INFO extract extract_request date=2026-11-04 page=5 attempt=1 status=200
+2026-12-15 15:25:03,090 INFO extract extract_request date=2026-11-01 page=7 attempt=1 status=200
+2026-12-15 15:25:03,109 INFO extract extract_request date=2026-11-04 page=6 attempt=1 status=200
+2026-12-15 15:25:03,110 WARNING extract extract_retry date=2026-11-01 page=8 attempt=1 status=503 wait=0.520
+2026-12-15 15:25:03,111 INFO extract extract_request date=2026-11-04 page=7 attempt=1 status=200
+2026-12-15 15:25:03,114 INFO extract extract_request date=2026-11-04 page=8 attempt=1 status=200
+2026-12-15 15:25:03,114 INFO extract extract_summary date=2026-11-04 pages=8 rows=144 requests=8 status_200=8 status_429=0 status_503=0 status_other=0 retries=0 max_wait=0.000
+2026-12-15 15:25:03,158 INFO extract extract_start date=2026-11-07
+2026-12-15 15:25:03,162 INFO extract extract_request date=2026-11-07 page=1 attempt=1 status=200
+2026-12-15 15:25:03,169 INFO extract extract_request date=2026-11-07 page=2 attempt=1 status=200
+2026-12-15 15:25:03,170 INFO extract extract_start date=2026-11-03
+2026-12-15 15:25:03,173 INFO extract extract_request date=2026-11-07 page=3 attempt=1 status=200
+2026-12-15 15:25:03,175 INFO extract extract_request date=2026-11-03 page=1 attempt=1 status=200
+2026-12-15 15:25:03,175 WARNING extract extract_retry date=2026-11-07 page=4 attempt=1 status=503 wait=0.560
+2026-12-15 15:25:03,175 INFO extract extract_start date=2026-11-06
+2026-12-15 15:25:03,177 INFO extract extract_request date=2026-11-03 page=2 attempt=1 status=200
+2026-12-15 15:25:03,178 WARNING extract extract_retry date=2026-11-06 page=1 attempt=1 status=503 wait=0.516
+2026-12-15 15:25:03,181 INFO extract extract_request date=2026-11-03 page=3 attempt=1 status=200
+2026-12-15 15:25:03,186 INFO extract extract_request date=2026-11-03 page=4 attempt=1 status=200
+2026-12-15 15:25:03,193 WARNING extract extract_retry date=2026-11-03 page=5 attempt=1 status=503 wait=0.561
+2026-12-15 15:25:03,243 INFO extract extract_start date=2026-11-05
+2026-12-15 15:25:03,246 WARNING extract extract_retry date=2026-11-05 page=1 attempt=1 status=503 wait=0.543
+2026-12-15 15:25:03,346 INFO extract extract_start date=2026-11-02
+2026-12-15 15:25:03,349 INFO extract extract_request date=2026-11-02 page=1 attempt=1 status=200
+2026-12-15 15:25:03,351 INFO extract extract_request date=2026-11-02 page=2 attempt=1 status=200
+2026-12-15 15:25:03,353 INFO extract extract_request date=2026-11-02 page=3 attempt=1 status=200
+2026-12-15 15:25:03,355 INFO extract extract_request date=2026-11-02 page=4 attempt=1 status=200
+2026-12-15 15:25:03,356 INFO extract extract_request date=2026-11-02 page=5 attempt=1 status=200
+2026-12-15 15:25:03,358 INFO extract extract_request date=2026-11-02 page=6 attempt=1 status=200
+2026-12-15 15:25:03,359 INFO extract extract_request date=2026-11-02 page=7 attempt=1 status=200
+2026-12-15 15:25:03,361 INFO extract extract_request date=2026-11-02 page=8 attempt=1 status=200
+2026-12-15 15:25:03,362 INFO extract extract_summary date=2026-11-02 pages=8 rows=144 requests=8 status_200=8 status_429=0 status_503=0 status_other=0 retries=0 max_wait=0.000
+2026-12-15 15:25:03,633 INFO extract extract_request date=2026-11-01 page=8 attempt=2 status=200
+2026-12-15 15:25:03,634 INFO extract extract_summary date=2026-11-01 pages=8 rows=144 requests=9 status_200=8 status_429=0 status_503=1 status_other=0 retries=1 max_wait=0.520
+2026-12-15 15:25:03,698 INFO extract extract_request date=2026-11-06 page=1 attempt=2 status=200
+2026-12-15 15:25:03,700 WARNING extract extract_retry date=2026-11-06 page=2 attempt=1 status=503 wait=0.749
+2026-12-15 15:25:03,737 INFO extract extract_request date=2026-11-07 page=4 attempt=2 status=200
+2026-12-15 15:25:03,739 INFO extract extract_request date=2026-11-07 page=5 attempt=1 status=200
+2026-12-15 15:25:03,740 INFO extract extract_request date=2026-11-07 page=6 attempt=1 status=200
+2026-12-15 15:25:03,742 INFO extract extract_request date=2026-11-07 page=7 attempt=1 status=200
+2026-12-15 15:25:03,743 WARNING extract extract_retry date=2026-11-07 page=8 attempt=1 status=503 wait=0.507
+2026-12-15 15:25:03,763 INFO extract extract_request date=2026-11-03 page=5 attempt=2 status=200
+2026-12-15 15:25:03,768 INFO extract extract_request date=2026-11-03 page=6 attempt=1 status=200
+2026-12-15 15:25:03,770 WARNING extract extract_retry date=2026-11-03 page=7 attempt=1 status=503 wait=0.719
+2026-12-15 15:25:03,791 INFO extract extract_request date=2026-11-05 page=1 attempt=2 status=200
+2026-12-15 15:25:03,800 INFO extract extract_request date=2026-11-05 page=2 attempt=1 status=200
+2026-12-15 15:25:03,805 WARNING extract extract_retry date=2026-11-05 page=3 attempt=1 status=503 wait=0.662
+2026-12-15 15:25:04,257 INFO extract extract_request date=2026-11-07 page=8 attempt=2 status=200
+2026-12-15 15:25:04,258 INFO extract extract_summary date=2026-11-07 pages=8 rows=144 requests=10 status_200=8 status_429=0 status_503=2 status_other=0 retries=2 max_wait=0.560
+2026-12-15 15:25:04,452 WARNING extract extract_retry date=2026-11-06 page=2 attempt=2 status=503 wait=1.424
+2026-12-15 15:25:04,476 INFO extract extract_request date=2026-11-05 page=3 attempt=2 status=200
+2026-12-15 15:25:04,489 INFO extract extract_request date=2026-11-05 page=4 attempt=1 status=200
+2026-12-15 15:25:04,491 INFO extract extract_request date=2026-11-03 page=7 attempt=2 status=200
+2026-12-15 15:25:04,492 INFO extract extract_request date=2026-11-05 page=5 attempt=1 status=200
+2026-12-15 15:25:04,493 WARNING extract extract_retry date=2026-11-03 page=8 attempt=1 status=503 wait=0.651
+2026-12-15 15:25:04,494 INFO extract extract_request date=2026-11-05 page=6 attempt=1 status=200
+2026-12-15 15:25:04,499 INFO extract extract_request date=2026-11-05 page=7 attempt=1 status=200
+2026-12-15 15:25:04,501 INFO extract extract_request date=2026-11-05 page=8 attempt=1 status=200
+2026-12-15 15:25:04,501 INFO extract extract_summary date=2026-11-05 pages=8 rows=144 requests=10 status_200=8 status_429=0 status_503=2 status_other=0 retries=2 max_wait=0.662
+2026-12-15 15:25:04,755 INFO transform transform_summary date=2026-11-01 pages=8 silver_rows=144 gold_rows=6 sensors=6 duplicates=0
+2026-12-15 15:25:04,755 INFO transform transform_summary date=2026-11-02 pages=8 silver_rows=144 gold_rows=6 sensors=6 duplicates=0
+2026-12-15 15:25:04,766 INFO transform transform_summary date=2026-11-04 pages=8 silver_rows=144 gold_rows=6 sensors=6 duplicates=0
+2026-12-15 15:25:05,150 INFO extract extract_request date=2026-11-03 page=8 attempt=2 status=200
+2026-12-15 15:25:05,151 INFO extract extract_summary date=2026-11-03 pages=8 rows=144 requests=11 status_200=8 status_429=0 status_503=3 status_other=0 retries=3 max_wait=0.719
+2026-12-15 15:25:05,731 INFO transform transform_summary date=2026-11-05 pages=8 silver_rows=144 gold_rows=6 sensors=6 duplicates=0
+2026-12-15 15:25:05,883 INFO extract extract_request date=2026-11-06 page=2 attempt=3 status=200
+2026-12-15 15:25:05,890 INFO extract extract_request date=2026-11-06 page=3 attempt=1 status=200
+2026-12-15 15:25:05,899 INFO extract extract_request date=2026-11-06 page=4 attempt=1 status=200
+2026-12-15 15:25:05,902 WARNING extract extract_retry date=2026-11-06 page=5 attempt=1 status=429 retry_after=2 wait=2.000
+2026-12-15 15:25:06,037 INFO transform transform_summary date=2026-11-07 pages=8 silver_rows=144 gold_rows=6 sensors=6 duplicates=0
+2026-12-15 15:25:06,175 INFO load load_summary date=2026-11-04 rows_in=6 rows_before=0 rows_after=6
+2026-12-15 15:25:06,346 INFO load load_summary date=2026-11-01 rows_in=6 rows_before=6 rows_after=12
+2026-12-15 15:25:06,960 INFO transform transform_summary date=2026-11-03 pages=8 silver_rows=144 gold_rows=6 sensors=6 duplicates=0
+2026-12-15 15:25:07,512 INFO load load_summary date=2026-11-07 rows_in=6 rows_before=12 rows_after=18
+2026-12-15 15:25:07,905 INFO extract extract_request date=2026-11-06 page=5 attempt=2 status=200
+2026-12-15 15:25:07,908 INFO extract extract_request date=2026-11-06 page=6 attempt=1 status=200
+2026-12-15 15:25:07,910 INFO extract extract_request date=2026-11-06 page=7 attempt=1 status=200
+2026-12-15 15:25:07,913 INFO extract extract_request date=2026-11-06 page=8 attempt=1 status=200
+2026-12-15 15:25:07,913 INFO extract extract_summary date=2026-11-06 pages=8 rows=144 requests=12 status_200=8 status_429=1 status_503=3 status_other=0 retries=4 max_wait=2.000
+2026-12-15 15:25:08,019 INFO load load_summary date=2026-11-05 rows_in=6 rows_before=18 rows_after=24
+2026-12-15 15:25:08,602 INFO load load_summary date=2026-11-03 rows_in=6 rows_before=24 rows_after=30
+2026-12-15 15:25:09,437 INFO transform transform_summary date=2026-11-06 pages=8 silver_rows=144 gold_rows=6 sensors=6 duplicates=0
+2026-12-15 15:25:10,576 INFO load load_summary date=2026-11-06 rows_in=6 rows_before=30 rows_after=36
+2026-12-15 15:25:12,274 INFO load load_summary date=2026-11-02 rows_in=6 rows_before=36 rows_after=42
+2026-12-15 15:30:40,587 INFO load load_summary date=2026-11-03 rows_in=6 rows_before=42 rows_after=42
+2026-12-15 15:30:41,203 INFO load load_summary date=2026-11-03 rows_in=6 rows_before=42 rows_after=42

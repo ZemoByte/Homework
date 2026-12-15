@@ -8,3 +8,4 @@ polars==2.2.0
 polars-runtime-32==2.2.0
 duckdb_engine==0.17.0
 SQLAlchemy==2.1.10
+requests==2.34.2
