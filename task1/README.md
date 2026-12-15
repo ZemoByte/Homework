@@ -1,7 +1,6 @@
 # Task 1 - Week 1 assignment
 
-Python for Data Engineering, AzTU, master's program, group M656a.
-Student: Rahim. Student ID: 2026201235.
+Python for Data Engineering, AzTU, master's program.
 
 All work for the Week 1 assignment is in this folder.
 
@@ -85,17 +84,17 @@ All methods produced 39,088,847.84 AZN. The largest cell difference was
 ## Run
 
 ```bash
-.venv/bin/python task1/agg_pure.py 2026201235
-.venv/bin/python task1/bench_formats.py 2026201235
-.venv/bin/python task1/agg_pandas.py 2026201235
-.venv/bin/python task1/agg_duckdb.py 2026201235
-.venv/bin/python task1/agg_duckdb.py 2026201235 --threads 8
+.venv/bin/python task1/agg_pure.py YOUR_ID
+.venv/bin/python task1/bench_formats.py YOUR_ID
+.venv/bin/python task1/agg_pandas.py YOUR_ID
+.venv/bin/python task1/agg_duckdb.py YOUR_ID
+.venv/bin/python task1/agg_duckdb.py YOUR_ID --threads 8
 .venv/bin/python task1/compare.py
 ```
 
 ## Screenshots
 
-Each screenshot starts with `whoami`, `date`, and `Student ID: 2026201235`.
+Each screenshot starts with `whoami`, `date`, and the student ID.
 
 - `01-environment.png`: Python version, packages, dataset size, first rows
 - `02-pure-python.png`: pure-Python run

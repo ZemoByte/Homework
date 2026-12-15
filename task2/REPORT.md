@@ -1,6 +1,6 @@
 # Week 2 report
 
-Rahim, Student ID 2026201235, group M656a, 12 December 2026.
+12 December 2026.
 
 ## Row counts
 

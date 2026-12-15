@@ -1,7 +1,6 @@
 # Task 2 - Week 2 assignment
 
-Python for Data Engineering, AzTU, master's program, group M656a.
-Student: Rahim. Student ID: 2026201235.
+Python for Data Engineering, AzTU, master's program.
 
 This folder contains the Week 2 dirty data cleaning assignment.
 
@@ -67,16 +66,16 @@ times faster.
 ## Run
 
 ```bash
-.venv/bin/python task2/inspect_data.py 2026201235 orders
-.venv/bin/python task2/inspect_data.py 2026201235 customers
-.venv/bin/python task2/clean_analyze.py 2026201235 log
-.venv/bin/python task2/clean_analyze.py 2026201235 analysis
-.venv/bin/python task2/polars_pipeline.py 2026201235
+.venv/bin/python task2/inspect_data.py YOUR_ID orders
+.venv/bin/python task2/inspect_data.py YOUR_ID customers
+.venv/bin/python task2/clean_analyze.py YOUR_ID log
+.venv/bin/python task2/clean_analyze.py YOUR_ID analysis
+.venv/bin/python task2/polars_pipeline.py YOUR_ID
 ```
 
 ## Screenshots
 
-Each screenshot starts with `whoami`, `date`, and `Student ID: 2026201235`.
+Each screenshot starts with `whoami`, `date`, and the student ID.
 
 - `01-orders.png`: orders shape, info, missing values, value counts and three suspicious points
 - `02-customers.png`: customers shape, info, missing values and city value counts
