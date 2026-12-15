@@ -10,3 +10,9 @@ orders_*.csv
 *.jsonl
 data/
 results/
+*_people_*.csv
+*_items_*.csv
+*_events_*.csv
+*_changes_*.csv
+*.duckdb
+*.duckdb.wal

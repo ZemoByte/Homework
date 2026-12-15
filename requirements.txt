@@ -6,3 +6,5 @@ python-dateutil==4.0.0
 tzdata==2026.6
 polars==2.2.0
 polars-runtime-32==2.2.0
+duckdb_engine==0.17.0
+SQLAlchemy==2.1.10
