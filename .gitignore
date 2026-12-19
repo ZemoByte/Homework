@@ -19,3 +19,4 @@ results/
 task4/bronze/
 task4/silver/
 task4/gold/
+API/*.db*
